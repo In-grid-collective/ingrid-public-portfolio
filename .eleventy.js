@@ -50,7 +50,6 @@ module.exports = function(eleventyConfig) {
 	eleventyConfig.addPassthroughCopy({ "public/css": "css" });//??
 	eleventyConfig.addPassthroughCopy({ "public/assets/fonts": "public/assets/fonts" });
 	eleventyConfig.addPassthroughCopy({ "public/assets/img": "assets/img" });
-	eleventyConfig.addPassthroughCopy({ "public/CNAME": "CNAME" });
 	// eleventyConfig.addPassthroughCopy("../../public/assets/img");
 
 	// Run Eleventy when these files change:
