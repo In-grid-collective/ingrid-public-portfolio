@@ -1,6 +1,6 @@
 ---
 title: Servpub Book
-description: Publishing as Collective Infrastructure challenges the idea of the book as a fixed object and reimagines publishing as a collective, political, and infrastructural practice. Due Spring 2026
+description: Publishing as Collective Infrastructure challenges the idea of the book as a fixed object and reimagines publishing as a collective, political, and infrastructural practice. Published 2027.
 
 date: 2026-04-01
 icon: Servpub-cover.png
@@ -8,6 +8,8 @@ tags:
     - servpub
     - infrastructure
     - counter cloud
+imagegallery: 
+    - ServPub-Book.jpeg
 
 credits:
   - id: raston

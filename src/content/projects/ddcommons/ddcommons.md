@@ -13,16 +13,18 @@ imagegallery:
   - server.jpg
 
 credits:
+  - id: gsimms
+    role: producer
+  - id: sliao
+    role: producer 
+  - id: yjin
+    role: producer
+  - id: vradchenko
+    role: producer
   - id: raston
     role: producer 
   - id: ktindle
     role: producer 
-  - id: sliao
-    role: producer 
-  - id: gsimms
-    role: producer
-  - id: bdesouky
-    role: producer
     
 ---
 
@@ -43,4 +45,4 @@ Here, digital infrastructure means a local based server (like the internet) that
 
 By doing this we can highlight what a digital space could be like when shaped through local communities; providing connection, support and the sharing of knowledge in a non-extractive way; promoting digital access and literacy whilst prioritising inclusivity.
 
-This project has been initially funded by Connecting Scotland: Place Based Digital Inclusion a collaboration between Scottish Government and SCVO to increase digital inclusion. Original development partnership was between Cake or Dice, Scottish Refugee Council (Dundee), Scrap Antics, Dundee Makerspace, Abertay University (Computer Arts), In-Grid Collective. This group is still learning and growing.
+This project has been initially funded by Connecting Scotland: Place Based Digital Inclusion a collaboration between Scottish Government and SCVO to increase digital inclusion. Original development partnership was between Cake or Dice, Scottish Refugee Council (Dundee), Scrap Antics, Dundee Makerspace, Abertay University (Computer Arts), In-Grid Collective. This group is still learning and growing. We are in a new phase of research collaborating with [permacomputing club](https://london.permacomputing.net/).
