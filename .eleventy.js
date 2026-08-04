@@ -50,6 +50,7 @@ module.exports = function(eleventyConfig) {
 	eleventyConfig.addPassthroughCopy({ "public/css": "css" });//??
 	eleventyConfig.addPassthroughCopy({ "public/assets/fonts": "public/assets/fonts" });
 	eleventyConfig.addPassthroughCopy({ "public/assets/img": "assets/img" });
+	eleventyConfig.addPassthroughCopy({ "public/CNAME": "CNAME" });
 	// eleventyConfig.addPassthroughCopy("../../public/assets/img");
 
 	// Run Eleventy when these files change:
@@ -109,6 +110,9 @@ module.exports = function(eleventyConfig) {
 		return (tags || []).filter(tag => ["all", "nav", "project", "projects"].indexOf(tag) === -1);
 	});
 
+
+	// Safely embed a JS value as JSON inside a <script type="application/ld+json"> block.
+	eleventyConfig.addFilter("jsonify", (value) => JSON.stringify(value));
 
 	eleventyConfig.addFilter("getPerson", (people,label) => {
 		let person = people.filter(p => p.key === label)[0];

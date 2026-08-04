@@ -1,5 +1,7 @@
 ---
 layout: base.njk
+title: About — In-grid
+description: Who In-grid is, what we do, and our press and publications — a London-based trans*feminist collective making infrastructures, artworks, events and writing around digital systems.
 eleventyNavigation:
   key: About
   order: 2

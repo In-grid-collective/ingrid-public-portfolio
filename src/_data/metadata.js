@@ -1,11 +1,12 @@
 module.exports = {
 	title: "In-grid",
-	url: "https://example.com/",
+	url: "https://www.in-grid.io/",
 	language: "en",
-	description: "In-grid projects.",
+	description: "In-grid is a trans*feminist collective of artists, educators and technologists working in and around digital infrastructures.",
+	image: "/assets/img/Icon.png",
 	author: {
-		name: "Your Name Here",
-		email: "youremailaddress@example.com",
-		url: "https://example.com/about-me/"
+		name: "In-grid",
+		email: "in-grid@in-grid.io",
+		url: "https://www.in-grid.io/about/"
 	}
 }
