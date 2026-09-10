@@ -66,7 +66,7 @@ eleventyNavigation:
 
   __PUBLICATIONS:__
 
-  - Publishing as Collective Infrastructure, In-grid, Minor Compositions, noNames, Shape, Systerserver, a.o., ISBN 978-1-57027-454-1, Upcoming
+  - Publishing as Collective Infrastructure, In-grid, Minor Compositions, noNames, Shape, Systerserver, a.o., ISBN 978-1-57027-454-1. <a href="https://www.minorcompositions.info/?p=1918" target="_blank">https://www.minorcompositions.info/?p=1918</a>
 
   - In-grid, Dossier, 2024 [https://cloud.servus.at/s/2aYXqnDjLBK5Nkm](https://cloud.servus.at/s/2aYXqnDjLBK5Nkm)
 

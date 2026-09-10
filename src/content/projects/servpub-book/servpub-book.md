@@ -33,6 +33,8 @@ Publishing as Collective Infrastructure challenges the idea of the book as a fix
 
 Publishing as Collective Infrastructure does not have a single, unified author. Instead, it is a polyphonic work shaped by the shared labor, ideas, and practices of multiple collectives and projects which reflect the book’s commitment to publishing as a social, infrastructural, and political process.
 
+<a href="https://www.minorcompositions.info/?p=1918" target="_blank">Read the book here.</a>
+
 Supported by [Open Book Futures: Experimental Publishing](https://copim.pub/projects/open-book-futures-2023-2026/)
 
 Published by [Minor Compositions](https://www.minorcompositions.info).
