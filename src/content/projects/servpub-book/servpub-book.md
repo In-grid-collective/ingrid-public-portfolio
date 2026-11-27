@@ -8,6 +8,7 @@ tags:
     - servpub
     - infrastructure
     - counter cloud
+    - publication
 imagegallery: 
     - ServPub-Book.jpeg
 

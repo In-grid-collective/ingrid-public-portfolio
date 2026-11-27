@@ -7,6 +7,7 @@ tags:
     - servpub
     - infrastructure
     - counter cloud
+    - publication
 imagegallery: 
     - panel.jpg
     - Newspaper2.jpg

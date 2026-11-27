@@ -92,6 +92,11 @@ npm run serve
 npm run build
 ```
 
+Then upload contents of _site folder to servus via ftp (Becky has this set-up)
+
+
+### Building to old github pages test env
+
 Then to push to the github pages branch run:
 
 ```

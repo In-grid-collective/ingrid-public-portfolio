@@ -8,7 +8,8 @@ tags:
   - talk
   - live performance
   - lore
-  - zine
+  - publication
+  - exhibition
 imagegallery: 
     - batool2.JPEG
     - chris1.jpeg
