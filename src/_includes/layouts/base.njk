@@ -3,8 +3,38 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		{%- set pageUrl %}{{ page.url | htmlBaseUrl(metadata.url) }}{% endset %}
+		{%- set pageImage %}{{ (ogImage or metadata.image) | htmlBaseUrl(metadata.url) }}{% endset %}
 		<title>{{ title or metadata.title }}</title>
 		<meta name="description" content="{{ description or metadata.description }}">
+		<link rel="canonical" href="{{ pageUrl }}">
+		<link rel="icon" type="image/png" href="/assets/img/Icon.png">
+
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content="{{ metadata.title }}">
+		<meta property="og:title" content="{{ title or metadata.title }}">
+		<meta property="og:description" content="{{ description or metadata.description }}">
+		<meta property="og:url" content="{{ pageUrl }}">
+		<meta property="og:image" content="{{ pageImage }}">
+
+		{%- if page.url == "/" %}
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Organization",
+			"name": {{ metadata.title | jsonify | safe }},
+			"description": {{ metadata.description | jsonify | safe }},
+			"url": {{ pageUrl | jsonify | safe }},
+			"email": {{ metadata.author.email | jsonify | safe }},
+			"logo": {{ pageImage | jsonify | safe }},
+			"sameAs": [
+				"https://www.instagram.com/in_grid___/",
+				"https://ra.co/promoters/107548",
+				"https://www.youtube.com/channel/UCPoWmR0tEQFuGahW9xjbJcA"
+			]
+		}
+		</script>
+		{%- endif %}
 		<script src="/js/navbar.js"></script>
 		<!-- Required Core stylesheet -->
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>

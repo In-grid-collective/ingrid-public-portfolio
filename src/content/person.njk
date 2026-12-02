@@ -9,11 +9,23 @@
   },
   permalink: "/people/{{person.key}}/",
   eleventyComputed: {
-    title: "{{person.name}}"
+    title: "{{person.name}}",
+    description: "{{person.bio}}"
   }
 
 }
 ---
+
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "Person",
+	"name": {{ person.name | jsonify | safe }},
+	"description": {{ person.bio | jsonify | safe }},
+	"url": {{ page.url | htmlBaseUrl(metadata.url) | jsonify | safe }}
+	{%- if person.website %}, "sameAs": [{{ person.website | jsonify | safe }}]{% endif %}
+}
+</script>
 
 
 <div class="mt-2 grid grid-cols-1 md:grid-cols-3 gap-4 p-1">

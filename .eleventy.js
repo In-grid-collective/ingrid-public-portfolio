@@ -110,6 +110,9 @@ module.exports = function(eleventyConfig) {
 	});
 
 
+	// Safely embed a JS value as JSON inside a <script type="application/ld+json"> block.
+	eleventyConfig.addFilter("jsonify", (value) => JSON.stringify(value));
+
 	eleventyConfig.addFilter("getPerson", (people,label) => {
 		let person = people.filter(p => p.key === label)[0];
 		return person;
